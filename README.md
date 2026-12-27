@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - 
 ### currently learning ...
 - demystifying iOS
-- re-reading designing data intensive application
+- re-reading designing data intensive applications
 
 ### fun things about me ⚡ :
   - love all things [lorde](https://open.spotify.com/artist/163tK9Wjr9P9DmM0AVK7lm?si=F4DiZ8YGSj-2F9k_sUMNew)
